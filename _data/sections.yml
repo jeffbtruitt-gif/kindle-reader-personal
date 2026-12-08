@@ -1,9 +1,27 @@
 # One entry per section. Order here is the order on the home page.
-#   folder: the folder name (lowercase, no spaces). Must match the folder
+#   folder: the folder path (lowercase, no spaces). Must match the folder
 #           and the "section:" value in each article's front matter.
+#           A sub-section's folder sits inside its parent, e.g. liquidity/news.
 #   title:  what the home page and nav bars show.
 #   kind:   dated (new file most days) or evergreen (reference pages only).
 #           Informational; the layouts handle both either way.
+#   parent: (sub-sections only) the parent section's folder. Sub-sections are
+#           listed on the parent's page instead of the home page.
 - folder: liquidity
   title: Liquidity
   kind: dated
+
+- folder: liquidity/news
+  title: Liquidity News
+  kind: dated
+  parent: liquidity
+
+- folder: liquidity/information
+  title: Liquidity Information
+  kind: evergreen
+  parent: liquidity
+
+- folder: liquidity/empyrean-project
+  title: Liquidity Empyrean Project
+  kind: evergreen
+  parent: liquidity

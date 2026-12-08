@@ -6,7 +6,12 @@ Read this before you commit. The site is read on a Kindle's built-in browser, so
 
 - Dated article: `<section>/YYYY-MM-DD-short-slug.md` (for example `liquidity/2026-12-04-fed-repo-usage.md`)
 - Evergreen article: `<section>/short-slug.md` (for example `liquidity/lcr-basics.md`)
-- `<section>` must be a folder listed in `_data/sections.yml`.
+- `<section>` must be a folder listed in `_data/sections.yml`. Some sections are sub-sections inside a parent folder. Current sections:
+  - `liquidity` (Liquidity)
+  - `liquidity/news` (Liquidity News): dated news articles
+  - `liquidity/information` (Liquidity Information): evergreen explainers
+  - `liquidity/empyrean-project` (Liquidity Empyrean Project): project notes. Public site: nothing confidential.
+- For a sub-section, the file path and `section:` value both use the full path, for example `liquidity/news/2026-12-09-fed-proposal.md` with `section: liquidity/news`.
 - Add new files, or overwrite only files you created. Do not edit anything else: no layouts (`_layouts/`, `_includes/`), no `_data/`, no `_config.yml`, and no `index.md` or `archive.md` files. The index pages are generated automatically from your front matter, so you never need to touch them.
 
 ## Front matter (required on every article)

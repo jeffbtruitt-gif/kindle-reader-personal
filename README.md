@@ -62,6 +62,19 @@ Pick a folder name, for example `markets`.
 
 That's all. No template edits. A **dated** section receives `markets/YYYY-MM-DD-slug.md` files with `type: dated`. An **evergreen-only** section receives `markets/slug.md` files with `type: evergreen`, and its page shows only the Evergreen list. (`archive.md` is harmless there; you can skip it.)
 
+## Adding a sub-section
+
+A sub-section lives inside a parent folder and is listed on the parent's page (not the home page). It is the same two steps, with a `parent:` line and the full folder path everywhere:
+
+```yaml
+- folder: liquidity/news
+  title: Liquidity News
+  kind: dated
+  parent: liquidity
+```
+
+Then create `liquidity/news/index.md` and `liquidity/news/archive.md` with `section: liquidity/news`. Articles go in `liquidity/news/` with `section: liquidity/news`. The Up link on a sub-section page goes to its parent.
+
 ## Removing the samples
 
 Delete the two files titled "SAMPLE - delete me" in `liquidity/`.
