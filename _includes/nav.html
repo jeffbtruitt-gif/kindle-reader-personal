@@ -1,0 +1,6 @@
+{% comment %}
+  Navigation bar. Parameters (all optional):
+  up, up_title, prev, next  (full URLs, already including site.baseurl)
+  Pairs (Home + Up, Previous + Next) sit side by side when both exist,
+  otherwise each link is a full-width block.
+{% endcomment %}<div class="nav">{% if include.up %}<a class="half left" href="{{ site.baseurl }}/">Home</a><a class="half" href="{{ include.up }}">Up: {{ include.up_title | escape }}</a>{% else %}<a href="{{ site.baseurl }}/">Home</a>{% endif %}{% if include.prev and include.next %}<a class="half left" href="{{ include.prev }}">&laquo; Previous</a><a class="half" href="{{ include.next }}">Next &raquo;</a>{% elsif include.prev %}<a href="{{ include.prev }}">&laquo; Previous</a>{% elsif include.next %}<a href="{{ include.next }}">Next &raquo;</a>{% endif %}</div>

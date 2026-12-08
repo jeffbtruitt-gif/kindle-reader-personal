@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{% assign sec = site.data.sections | where: "folder", page.section | first %}{% assign sec_title = sec.title | default: page.section %}{% assign up_url = site.baseurl | append: "/" | append: page.section | append: "/" %}{% assign sec_pages = site.pages | where: "section", page.section %}{% assign dated = sec_pages | where: "type", "dated" | sort: "date" | reverse %}{% assign ever = sec_pages | where: "type", "evergreen" | sort_natural: "title" %}{% assign seq = dated | concat: ever %}{% assign idx = -1 %}{% for p in seq %}{% if p.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}{% assign prev_url = nil %}{% assign next_url = nil %}{% if idx > 0 %}{% assign i = idx | minus: 1 %}{% assign prev_url = site.baseurl | append: seq[i].url %}{% endif %}{% if idx >= 0 %}{% assign i = idx | plus: 1 %}{% if i < seq.size %}{% assign next_url = site.baseurl | append: seq[i].url %}{% endif %}{% endif %}
+{% include nav.html up=up_url up_title=sec_title prev=prev_url next=next_url %}
+<h1>{{ page.title | escape }}</h1>
+{% if page.type == "dated" and page.date %}<p class="meta">{{ page.date | date: "%B %-d, %Y" }}</p>{% endif %}
+{{ content }}
+{% include nav.html up=up_url up_title=sec_title prev=prev_url next=next_url %}

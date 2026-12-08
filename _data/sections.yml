@@ -1,0 +1,9 @@
+# One entry per section. Order here is the order on the home page.
+#   folder: the folder name (lowercase, no spaces). Must match the folder
+#           and the "section:" value in each article's front matter.
+#   title:  what the home page and nav bars show.
+#   kind:   dated (new file most days) or evergreen (reference pages only).
+#           Informational; the layouts handle both either way.
+- folder: liquidity
+  title: Liquidity
+  kind: dated

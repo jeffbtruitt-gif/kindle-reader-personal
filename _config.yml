@@ -1,0 +1,28 @@
+title: Kindle Reader
+description: Plain-text reading site for the Kindle browser.
+baseurl: /kindle-reader-personal
+url: https://jeffbtruitt-gif.github.io
+
+timezone: America/Chicago
+future: false
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# No plugins, no theme, no feed, no sitemap.
+plugins: []
+
+exclude:
+  - README.md
+  - AGENTS.md
+  - .gitignore
+
+# Every page uses the article layout unless it says otherwise.
+# Index pages set their own layout in front matter.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: article

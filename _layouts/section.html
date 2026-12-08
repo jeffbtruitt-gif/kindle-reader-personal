@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign sec = site.data.sections | where: "folder", page.section | first %}{% assign sec_title = sec.title | default: page.title %}{% assign sec_url = site.baseurl | append: "/" | append: page.section | append: "/" %}{% assign sec_pages = site.pages | where: "section", page.section %}{% assign dated = sec_pages | where: "type", "dated" | sort: "date" | reverse %}{% assign ever = sec_pages | where: "type", "evergreen" | sort_natural: "title" %}
+{% if page.archive %}{% include nav.html up=sec_url up_title=sec_title %}
+<h1>{{ sec_title | escape }}: full archive</h1>
+<div class="list">{% for p in dated %}<a href="{{ site.baseurl }}{{ p.url }}">{{ p.title | escape }}<span>{{ p.date | date: "%b %-d, %Y" }}</span></a>{% endfor %}</div>
+{% include nav.html up=sec_url up_title=sec_title %}
+{% else %}{% include nav.html %}
+<h1>{{ sec_title | escape }}</h1>
+{% if dated.size > 0 %}{% assign latest = dated | first %}<div class="list"><a href="{{ site.baseurl }}{{ latest.url }}">Latest: {{ latest.title | escape }}<span>{{ latest.date | date: "%b %-d, %Y" }}</span></a></div>
+{% if latest.summary %}<p class="sum">{{ latest.summary | escape }}</p>{% endif %}{% endif %}
+{% if ever.size > 0 %}<h2>Evergreen</h2>
+<div class="list">{% for p in ever %}<a href="{{ site.baseurl }}{{ p.url }}">{{ p.title | escape }}{% if p.summary %}<span>{{ p.summary | escape }}</span>{% endif %}</a>{% endfor %}</div>{% endif %}
+{% if dated.size > 0 %}<h2>Archive</h2>
+<div class="list">{% for p in dated limit: 30 %}<a href="{{ site.baseurl }}{{ p.url }}">{{ p.title | escape }}<span>{{ p.date | date: "%b %-d, %Y" }}</span></a>{% endfor %}{% if dated.size > 30 %}<a href="{{ sec_url }}archive.html">Older articles (full archive)</a>{% endif %}</div>{% endif %}
+{% include nav.html %}
+{% endif %}
