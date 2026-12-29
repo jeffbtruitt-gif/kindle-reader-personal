@@ -1,5 +1,5 @@
 ---
-title: "Claude 4: How People Use It"
+title: "Claude Guide 4: How People Use It"
 section: liquidity/ai-best-practices/claude
 type: evergreen
 summary: Real examples from banks and finance teams, and what usage data shows.

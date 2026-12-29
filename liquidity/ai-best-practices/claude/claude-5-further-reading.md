@@ -1,5 +1,5 @@
 ---
-title: "Claude 5: Further Reading"
+title: "Claude Guide 5: Further Reading"
 section: liquidity/ai-best-practices/claude
 type: evergreen
 summary: The most useful guides and tutorials, grouped by what you want to do.

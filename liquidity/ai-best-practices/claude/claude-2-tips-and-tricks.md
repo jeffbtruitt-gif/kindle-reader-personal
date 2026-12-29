@@ -1,5 +1,5 @@
 ---
-title: "Claude 2: Tips and Tricks"
+title: "Claude Guide 2: Tips and Tricks"
 section: liquidity/ai-best-practices/claude
 type: evergreen
 summary: Projects, skills, memory, privacy settings and safe ways to let Claude take actions.
