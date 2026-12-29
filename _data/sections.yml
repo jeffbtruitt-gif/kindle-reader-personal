@@ -39,3 +39,7 @@
   title: Claude
   kind: evergreen
   parent: ai-best-practices
+
+- folder: product-management
+  title: Product Management
+  kind: dated

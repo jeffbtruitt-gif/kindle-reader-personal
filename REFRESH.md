@@ -1,16 +1,17 @@
-# REFRESH.md: refreshing the AI Best Practices pages on command
+# REFRESH.md: refreshing the AI Best Practices and Product Management pages on command
 
 Use this when the site owner asks for a refresh, in words such as:
 
-- **"Refresh AI"**: everything below
+- **"Refresh AI"**: Latest Trends and Claude, below
 - **"Refresh trends"**: Latest Trends only
 - **"Refresh Claude"**: the Claude pages only
+- **"Refresh product management"**: Product Management only
 
 Follow AGENTS.md for writing, front matter, privacy and commits. This is the one case where an article written by an earlier session may be overwritten. A refresh never needs changes to layouts, `_data/` or index pages.
 
 ## Scope
 
-These pages are about the best general uses of AI, for anyone. They are not specific to liquidity, banking or finance. Mix home, school, nonprofit and workplace examples across many fields. Include a finance item only when it matters to a general reader.
+The AI pages are about the best general uses of AI, for anyone. They are not specific to liquidity, banking or finance. Mix home, school, nonprofit and workplace examples across many fields. Include a finance item only when it matters to a general reader.
 
 ## Before writing
 
@@ -45,6 +46,14 @@ Good places to check:
 - https://academy.claude.com/tutorials
 - https://claude.com/customers
 - https://www.anthropic.com/research (Economic Index reports)
+
+## Product Management (`product-management/`)
+
+- Add a **new dated edition**: `YYYY-MM-DD-product-management-best-practices-<month>-<year>.md`, titled "Product Management Best Practices: <Month> <Year>". If an edition already has today's date, update it instead.
+- Cover about six practices with what each means in practice and how strong the evidence is. Lead with what changed since the last edition.
+- Update the three evergreen parts in place if advice changed, and their "Last refreshed" dates. Keep the file names.
+- Check survey field dates, not just the year in a report's title. Say when a source sells training or software.
+- Good places to check: https://www.svpg.com/, https://www.producttalk.org/, https://www.mindtheproduct.com/, https://www.nngroup.com/ and the yearly Product Focus and State of Product Management surveys.
 
 ## Before finishing
 
