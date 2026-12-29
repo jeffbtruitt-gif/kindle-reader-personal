@@ -1,6 +1,6 @@
 ---
 title: "Claude Guide 1: Best Practices"
-section: liquidity/ai-best-practices/claude
+section: ai-best-practices/claude
 type: evergreen
 summary: How to ask Claude for what you want, pick a model and check the result.
 ---

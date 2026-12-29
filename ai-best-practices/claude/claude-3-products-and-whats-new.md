@@ -1,6 +1,6 @@
 ---
 title: "Claude Guide 3: Products and What's New"
-section: liquidity/ai-best-practices/claude
+section: ai-best-practices/claude
 type: evergreen
 summary: Which Claude product does what, and the changes from the past few weeks.
 ---

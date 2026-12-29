@@ -8,27 +8,31 @@ Use this when the site owner asks for a refresh, in words such as:
 
 Follow AGENTS.md for writing, front matter, privacy and commits. This is the one case where an article written by an earlier session may be overwritten. A refresh never needs changes to layouts, `_data/` or index pages.
 
+## Scope
+
+These pages are about the best general uses of AI, for anyone. They are not specific to liquidity, banking or finance. Mix home, school, nonprofit and workplace examples across many fields. Include a finance item only when it matters to a general reader.
+
 ## Before writing
 
 1. Pull the latest `main` and read the current pages. Note the "Last refreshed" date or newest edition date.
 2. Research online for what changed since then. Do not rely on memory for product names, plans, models or numbers.
 3. Prefer original sources. Say so in the text when a number comes from a company selling AI, or only from a secondary source.
 
-## Latest Trends (`liquidity/ai-best-practices/latest-trends/`)
+## Latest Trends (`ai-best-practices/latest-trends/`)
 
 - Add a **new dated edition**: `YYYY-MM-DD-ai-trends-<month>-<year>.md`, titled "AI Trends: <Month> <Year>". Older editions stay as the archive. If an edition already has today's date, update it instead.
-- Cover about six trends with what each means in practice, including one on banks and regulators, then "Articles worth reading" and "Sources".
+- Cover about six or seven trends with what each means in practice, including public attitudes and new rules that affect ordinary people or most businesses, then "Articles worth reading" and "Sources".
 - Lead with what is new since the last edition. Do not repeat an old item unless it changed.
 - Update `ai-best-practices-and-tips.md` in place if advice changed, and its "Last refreshed" date.
 
-## Claude (`liquidity/ai-best-practices/claude/`)
+## Claude (`ai-best-practices/claude/`)
 
 Overwrite these in place, keep the file names, and update "Last refreshed" on every page you rechecked:
 
 - `claude-1-best-practices.md`: current models, effort advice, advice that is now outdated
 - `claude-2-tips-and-tricks.md`: settings, menu names, plans
 - `claude-3-products-and-whats-new.md`: keep about the last two months of changes, drop older ones, remove expired offers
-- `claude-4-how-people-use-it.md`: add new examples, finance first, and retire the weakest
+- `claude-4-how-people-use-it.md`: add new examples from a mix of fields and everyday life, and retire the weakest
 - `claude-5-further-reading.md`: test every link, remove dead ones
 
 Good places to check:

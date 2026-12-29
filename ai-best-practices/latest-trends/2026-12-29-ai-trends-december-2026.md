@@ -1,12 +1,12 @@
 ---
 title: "AI Trends: December 2026"
-section: liquidity/ai-best-practices/latest-trends
+section: ai-best-practices/latest-trends
 type: dated
 date: 2026-12-29
-summary: Agents move into daily work, checking becomes the bottleneck, and what bank regulators said this year.
+summary: Agents move into daily work, checking becomes the bottleneck, and new rules on telling people when AI is used.
 ---
 
-AI tools are shifting from answering questions to carrying out tasks. The hard part is now checking the work, not producing it. This page covers six trends, what each means in practice, and articles worth reading.
+AI tools are shifting from answering questions to carrying out tasks. The hard part is now checking the work, not producing it. This page covers seven trends, what each means in practice, and articles worth reading.
 
 ## Words to know
 
@@ -36,7 +36,7 @@ They generally ask before big steps such as sending email or buying something. T
 
 AI makes a first draft fast. Someone still has to find out if it is right. Georgia Tech professor Karen Feigh calls this the **verification burden**.
 
-She points to a controlled trial in which experienced software developers took 19% longer with AI, while believing they were faster. In a Sage poll of finance professionals, 48% said they spend 15 or more hours a week on verification. The news report on that poll gave no sample size, so treat it as a signal rather than a measurement.
+She points to a controlled trial in which experienced software developers took 19% longer with AI, while believing they were faster.
 
 **In practice:** count the checking time when you judge whether AI helped.
 
@@ -54,20 +54,27 @@ Half named quality control of AI output as the most important human skill. 86% s
 
 **In practice:** agree as a team on what "checked" means and who signs off.
 
-## 6. Bank rules are catching up
+## 6. Half of Americans use chatbots, and most are uneasy
 
-- **US model risk guidance (April 17, 2026).** Banking regulators updated their guidance on **model risk**, the risk of losses from a wrong or misused model. It says generative and agentic AI are "not within the scope". That leaves a gap, not a free pass. Traditional forecasting models remain covered.
-- **US Treasury framework (February 2026).** Treasury released an AI risk framework for financial firms and a shared glossary. Both are voluntary.
-- **Global practices (October 15, 2026).** The Financial Stability Board, which coordinates financial regulators worldwide, published 12 sound practices for AI. They cover board oversight, data, human review and outside vendors. They are not presented as binding.
+Pew Research Center, a nonpartisan polling group, found that 49% of US adults use AI chatbots, up from 33% in 2024. About a quarter use them daily. That survey was in February 2026.
 
-**In practice for liquidity work:** forecasting is an established use. Societe Generale, for example, reports a 10% cut in the liquidity it uses during the day after adopting a forecasting tool. For chat tools and agents, follow your own institution's policy, because the US model guidance does not cover them.
+People see personal benefits: 30% say chatbots help their productivity, and 5% say they hurt it. Yet in October, 72% said AI is advancing too quickly, and 60% wanted more control over how it is used in their lives.
+
+**In practice:** tell people when AI helped with something they will rely on. Many care.
+
+## 7. New rules focus on openness
+
+- **European Union.** Since August 2, 2026, chatbots must tell people they are dealing with AI, unless it is obvious. Realistic fake images, audio and video must be labeled. Stricter rules for high-risk uses, such as hiring and education, were delayed to December 2027.
+- **Colorado.** Starting January 1, 2027, businesses must give notice when automated tools materially influence major decisions about a person. Someone turned down can correct wrong data and ask for a human to review the decision.
+
+**In practice:** if AI helps decide something about a person, keep a record and have someone ready to explain it. This is a summary, not legal advice.
 
 ## Articles worth reading
 
 - [Catching AI's mistakes is a mental burden](https://singularityhub.com/2026/11/20/catching-ais-mistakes-is-a-mental-burden-and-a-drag-on-productivity/): the best short read on checking.
 - [Zapier: AI agents survey](https://zapier.com/blog/ai-agents-survey/): how large companies use agents.
 - [Anthropic Economic Index, December 2026](https://www.anthropic.com/research/economic-index-december-2026-report): who uses AI and for what.
-- [FSB: sound practices for AI](https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence/): a short summary for financial firms.
+- [Pew: what we learned about AI in 2026](https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/): what Americans think and do, from a neutral source.
 
 ## Sources
 
@@ -76,9 +83,7 @@ Half named quality control of AI output as the most important human skill. 86% s
 - [Windows Forum: proactive agents compared](https://windowsforum.com/news/proactive-ai-agents-from-microsoft-openai-google-and-meta-availability-approval-and-privacy-risks.458698/)
 - [Anthropic: Claude Duet](https://claude.com/resources/articles/claude-duet)
 - [Karen Feigh on verification, November 20, 2026](https://singularityhub.com/2026/11/20/catching-ais-mistakes-is-a-mental-burden-and-a-drag-on-productivity/)
-- [Accounting Today on the Sage poll, July 7, 2026](https://www.accountingtoday.com/news/time-saved-by-ai-partially-cancelled-out-by-time-spent-checking-ai)
 - [Microsoft 2026 Work Trend Index (PDF)](https://assets-c4akfrf5b4d3f4b7.z01.azurefd.net/assets/2026/05/2026_Work_Trend_Index_Annual_Report_050526-4_69f9b41ca0945.pdf)
-- [Federal Reserve SR 26-2 (PDF)](https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf)
-- [Banking News AI: Treasury AI guidance](https://www.bankingnewsai.com/ai-regulation/treasury)
-- [Banking News AI: AI in bank treasury](https://www.bankingnewsai.com/ai-treasury-management)
-- [FSB, October 15, 2026](https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence/)
+- [Pew Research Center, December 18, 2026](https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/)
+- [Goodwin: EU AI transparency rules now in force](https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force)
+- [Holland & Knight: Colorado SB 189](https://www.hklaw.com/en/insights/publications/2026/05/colorado-governor-signs-sb-189)

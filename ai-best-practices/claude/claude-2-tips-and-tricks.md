@@ -1,6 +1,6 @@
 ---
 title: "Claude Guide 2: Tips and Tricks"
-section: liquidity/ai-best-practices/claude
+section: ai-best-practices/claude
 type: evergreen
 summary: Projects, skills, memory, privacy settings and safe ways to let Claude take actions.
 ---
@@ -54,8 +54,8 @@ Anthropic suggests looking for work with several inputs, a file as the result, a
 
 - "Repeat my request back to me, then ask your questions."
 - "Argue against this. What would a skeptic say?"
-- "Check that every number in this deck matches the spreadsheet. List any that don't."
-- "Read this as a board member would. What would you ask?"
+- "Check that every number in this document matches the spreadsheet. List any that don't."
+- "Read this as my toughest reader would. What would you ask?"
 - "Look at our past chats. Which of my tasks could you take over?" (Needs chat search, a paid feature.)
 - "What did you leave out?"
 

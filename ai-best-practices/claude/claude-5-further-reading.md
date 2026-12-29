@@ -1,6 +1,6 @@
 ---
 title: "Claude Guide 5: Further Reading"
-section: liquidity/ai-best-practices/claude
+section: ai-best-practices/claude
 type: evergreen
 summary: The most useful guides and tutorials, grouped by what you want to do.
 ---
@@ -37,8 +37,9 @@ These links lead off this site. Many of those pages use scripts and images, so t
 
 ## See how others use it
 
-- [Claude customer stories](https://claude.com/customers): more than 300, with several banks.
-- [How Anthropic's finance team uses Claude](https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers): the closest match to finance work.
+- [Claude customer stories](https://claude.com/customers): more than 300, across many fields.
+- [How Anthropic's finance team uses Claude](https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers): practical office examples, useful outside finance too.
+- [How people ask Claude for personal guidance](https://anthropic.com/research/claude-personal-guidance): what people ask about, and when Claude agrees too easily.
 
 ## Build software
 

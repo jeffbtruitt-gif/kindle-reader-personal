@@ -1,6 +1,6 @@
 ---
 layout: section
 title: Claude archive
-section: liquidity/ai-best-practices/claude
+section: ai-best-practices/claude
 archive: true
 ---

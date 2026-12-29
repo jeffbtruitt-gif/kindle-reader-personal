@@ -11,9 +11,9 @@ Read this before you commit. The site is read on a Kindle's built-in browser, so
   - `liquidity/news` (Liquidity News): dated news articles
   - `liquidity/information` (Liquidity Information): evergreen explainers
   - `liquidity/empyrean-project` (Liquidity Empyrean Project): project notes. Public site: nothing confidential.
-  - `liquidity/ai-best-practices` (AI Best Practices): holds the two sub-sections below, no articles of its own
-  - `liquidity/ai-best-practices/latest-trends` (Latest Trends): one dated edition per refresh, plus a tips page
-  - `liquidity/ai-best-practices/claude` (Claude): evergreen pages about using Claude
+  - `ai-best-practices` (AI Best Practices): a top-level section, for general use and not tied to liquidity. It holds the two sub-sections below, no articles of its own
+  - `ai-best-practices/latest-trends` (Latest Trends): one dated edition per refresh, plus a tips page
+  - `ai-best-practices/claude` (Claude): evergreen pages about using Claude
 - If you are asked to "refresh AI", "refresh trends" or "refresh Claude", follow [REFRESH.md](REFRESH.md).
 - For a sub-section, the file path and `section:` value both use the full path, for example `liquidity/news/2026-12-09-fed-proposal.md` with `section: liquidity/news`.
 - Add new files, or overwrite only files you created. Do not edit anything else: no layouts (`_layouts/`, `_includes/`), no `_data/`, no `_config.yml`, and no `index.md` or `archive.md` files. The index pages are generated automatically from your front matter, so you never need to touch them.

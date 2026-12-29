@@ -1,6 +1,6 @@
 ---
 title: AI Best Practices and Tips
-section: liquidity/ai-best-practices/latest-trends
+section: ai-best-practices/latest-trends
 type: evergreen
 summary: Habits that work with any AI tool, from asking well to checking the answer.
 ---
@@ -11,7 +11,7 @@ These habits apply to any AI assistant. The short version: explain the job as yo
 
 ## Asking
 
-- **Say what the result is for.** "Summarize this for a board member with two minutes" beats "summarize this."
+- **Say what the result is for.** "Summarize this for a busy reader with two minutes" beats "summarize this."
 - **Give the background.** Attach the document, name the audience and share the rules it must follow.
 - **Show an example.** A past report you liked teaches style better than a description.
 - **Define done.** State the length, the format and what must be included.
