@@ -1,0 +1,49 @@
+# REFRESH.md: refreshing the AI Best Practices pages on command
+
+Use this when the site owner asks for a refresh, in words such as:
+
+- **"Refresh AI"**: everything below
+- **"Refresh trends"**: Latest Trends only
+- **"Refresh Claude"**: the Claude pages only
+
+Follow AGENTS.md for writing, front matter, privacy and commits. This is the one case where an article written by an earlier session may be overwritten. A refresh never needs changes to layouts, `_data/` or index pages.
+
+## Before writing
+
+1. Pull the latest `main` and read the current pages. Note the "Last refreshed" date or newest edition date.
+2. Research online for what changed since then. Do not rely on memory for product names, plans, models or numbers.
+3. Prefer original sources. Say so in the text when a number comes from a company selling AI, or only from a secondary source.
+
+## Latest Trends (`liquidity/ai-best-practices/latest-trends/`)
+
+- Add a **new dated edition**: `YYYY-MM-DD-ai-trends-<month>-<year>.md`, titled "AI Trends: <Month> <Year>". Older editions stay as the archive. If an edition already has today's date, update it instead.
+- Cover about six trends with what each means in practice, including one on banks and regulators, then "Articles worth reading" and "Sources".
+- Lead with what is new since the last edition. Do not repeat an old item unless it changed.
+- Update `ai-best-practices-and-tips.md` in place if advice changed, and its "Last refreshed" date.
+
+## Claude (`liquidity/ai-best-practices/claude/`)
+
+Overwrite these in place, keep the file names, and update "Last refreshed" on every page you rechecked:
+
+- `claude-1-best-practices.md`: current models, effort advice, advice that is now outdated
+- `claude-2-tips-and-tricks.md`: settings, menu names, plans
+- `claude-3-products-and-whats-new.md`: keep about the last two months of changes, drop older ones, remove expired offers
+- `claude-4-how-people-use-it.md`: add new examples, finance first, and retire the weakest
+- `claude-5-further-reading.md`: test every link, remove dead ones
+
+Good places to check:
+
+- https://claude.com/changelog
+- https://www.anthropic.com/news
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+- https://code.claude.com/docs/en/best-practices
+- https://claude.com/docs/cowork/safety
+- https://academy.claude.com/tutorials
+- https://claude.com/customers
+- https://www.anthropic.com/research (Economic Index reports)
+
+## Before finishing
+
+- Each article is under about 1,200 words and each built page is under 30 KB.
+- Push to `main`, wait for the Pages build, then open the live pages and check that the new text and dates show.
+- Tell the owner in a few lines what changed, and what could not be tested.

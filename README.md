@@ -75,6 +75,12 @@ A sub-section lives inside a parent folder and is listed on the parent's page (n
 
 Then create `liquidity/news/index.md` and `liquidity/news/archive.md` with `section: liquidity/news`. Articles go in `liquidity/news/` with `section: liquidity/news`. The Up link on a sub-section page goes to its parent.
 
+Sub-sections can be nested more than one level, for example `liquidity/ai-best-practices/claude` with `parent: liquidity/ai-best-practices`.
+
+## Refreshing the AI pages
+
+Ask Claude to "refresh AI", "refresh trends" or "refresh Claude". The steps it follows are in [REFRESH.md](REFRESH.md).
+
 ## Removing the samples
 
 Delete the two files titled "SAMPLE - delete me" in `liquidity/`.

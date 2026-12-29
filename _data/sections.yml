@@ -25,3 +25,18 @@
   title: Liquidity Empyrean Project
   kind: evergreen
   parent: liquidity
+
+- folder: liquidity/ai-best-practices
+  title: AI Best Practices
+  kind: evergreen
+  parent: liquidity
+
+- folder: liquidity/ai-best-practices/latest-trends
+  title: Latest Trends
+  kind: dated
+  parent: liquidity/ai-best-practices
+
+- folder: liquidity/ai-best-practices/claude
+  title: Claude
+  kind: evergreen
+  parent: liquidity/ai-best-practices
